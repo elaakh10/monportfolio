@@ -1,0 +1,183 @@
+<!DOCTYPE html>
+<html lang="fr">
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Site personnel d'Ala Khalfallah, étudiante en cycle d'ingénieur en informatique à l'IIT.">
+    <title>Quizz : HTML, CSS et JavaScript | Ala KHALFALLAH</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Poppins:wght@600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <!-- Feuille de style commune à toutes les pages -->
+    <link rel="stylesheet" href="css/style.css">
+  </head>
+  <body>
+    <!-- En-tête : logo et menu de navigation (identique sur toutes les pages) -->
+    <header class="entete">
+      <div class="entete-contenu">
+        <a href="index.html" class="logo">Ala<span>.</span>K</a>
+        <nav aria-label="Navigation principale">
+          <ul>
+            <li><a href="index.html">Accueil</a></li>
+            <li><a href="parcours.html">Parcours</a></li>
+            <li><a href="competences.html">Compétences</a></li>
+            <li><a href="stages.html">Stages</a></li>
+            <li><a href="matieres.html">Matières</a></li>
+            <li><a href="projet.html">Projets</a></li>
+            <li><a href="passions.html">Passions</a></li>
+            <li><a href="quizz.html" class="actif">Quizz</a></li>
+            <li><a href="temoignage.html">Témoignage IIT</a></li>
+            <li><a href="contact.html" class="btn-nav">Contact</a></li>
+          </ul>
+        </nav>
+      </div>
+    </header>
+    <!-- Contenu principal de la page -->
+    <main>
+      <!-- Bannière de titre de la page -->
+      <section class="page-titre">
+        <h1>Quizz : HTML, CSS et JavaScript</h1>
+        <p>Obtenez votre note et la liste des bonnes réponses</p>
+      </section>
+      <section class="bloc">
+        <p class="intro">12 questions sur HTML, CSS et JavaScript. Répondez, puis cliquez sur « Valider ».</p>
+        <!-- Formulaire du quizz : la correction est faite par js/quizz.js -->
+        <form id="quizz" class="quizz">
+          <fieldset class="question" data-bonne="0">
+            <legend>1. Que signifie HTML ?</legend>
+            <label>
+            <input type="radio" name="q0" value="0"> HyperText Markup Language</label>
+            <label>
+            <input type="radio" name="q0" value="1"> High Tech Modern Language</label>
+            <label>
+            <input type="radio" name="q0" value="2"> HyperText Machine Language</label>
+            <p class="correction" hidden></p>
+          </fieldset>
+          <fieldset class="question" data-bonne="1">
+            <legend>2. Quelle balise sémantique contient le menu de navigation ?</legend>
+            <label>
+            <input type="radio" name="q1" value="0"> &lt;menu&gt;</label>
+            <label>
+            <input type="radio" name="q1" value="1"> &lt;nav&gt;</label>
+            <label>
+            <input type="radio" name="q1" value="2"> &lt;div&gt;</label>
+            <p class="correction" hidden></p>
+          </fieldset>
+          <fieldset class="question" data-bonne="0">
+            <legend>3. Quelle balise définit le pied de page ?</legend>
+            <label>
+            <input type="radio" name="q2" value="0"> &lt;footer&gt;</label>
+            <label>
+            <input type="radio" name="q2" value="1"> &lt;bottom&gt;</label>
+            <label>
+            <input type="radio" name="q2" value="2"> &lt;end&gt;</label>
+            <p class="correction" hidden></p>
+          </fieldset>
+          <fieldset class="question" data-bonne="2">
+            <legend>4. Quel attribut ajoute un texte alternatif à une image ?</legend>
+            <label>
+            <input type="radio" name="q3" value="0"> title</label>
+            <label>
+            <input type="radio" name="q3" value="1"> src</label>
+            <label>
+            <input type="radio" name="q3" value="2"> alt</label>
+            <p class="correction" hidden></p>
+          </fieldset>
+          <fieldset class="question" data-bonne="1">
+            <legend>5. Que signifie CSS ?</legend>
+            <label>
+            <input type="radio" name="q4" value="0"> Computer Style Sheets</label>
+            <label>
+            <input type="radio" name="q4" value="1"> Cascading Style Sheets</label>
+            <label>
+            <input type="radio" name="q4" value="2"> Creative Style System</label>
+            <p class="correction" hidden></p>
+          </fieldset>
+          <fieldset class="question" data-bonne="0">
+            <legend>6. Quelle propriété CSS change la couleur du texte ?</legend>
+            <label>
+            <input type="radio" name="q5" value="0"> color</label>
+            <label>
+            <input type="radio" name="q5" value="1"> font-color</label>
+            <label>
+            <input type="radio" name="q5" value="2"> text-style</label>
+            <p class="correction" hidden></p>
+          </fieldset>
+          <fieldset class="question" data-bonne="1">
+            <legend>7. Quelle balise crée un lien hypertexte ?</legend>
+            <label>
+            <input type="radio" name="q6" value="0"> &lt;link&gt;</label>
+            <label>
+            <input type="radio" name="q6" value="1"> &lt;a&gt;</label>
+            <label>
+            <input type="radio" name="q6" value="2"> &lt;href&gt;</label>
+            <p class="correction" hidden></p>
+          </fieldset>
+          <fieldset class="question" data-bonne="1">
+            <legend>8. Quel langage rend une page interactive côté navigateur ?</legend>
+            <label>
+            <input type="radio" name="q7" value="0"> SQL</label>
+            <label>
+            <input type="radio" name="q7" value="1"> JavaScript</label>
+            <label>
+            <input type="radio" name="q7" value="2"> XML</label>
+            <p class="correction" hidden></p>
+          </fieldset>
+          <fieldset class="question" data-bonne="0">
+            <legend>9. Quelle méthode JavaScript sélectionne un élément par son id ?</legend>
+            <label>
+            <input type="radio" name="q8" value="0"> getElementById()</label>
+            <label>
+            <input type="radio" name="q8" value="1"> querySelectorAll()</label>
+            <label>
+            <input type="radio" name="q8" value="2"> getElement()</label>
+            <p class="correction" hidden></p>
+          </fieldset>
+          <fieldset class="question" data-bonne="0">
+            <legend>10. Quelle balise sert à créer un formulaire ?</legend>
+            <label>
+            <input type="radio" name="q9" value="0"> &lt;form&gt;</label>
+            <label>
+            <input type="radio" name="q9" value="1"> &lt;input-form&gt;</label>
+            <label>
+            <input type="radio" name="q9" value="2"> &lt;fieldset-form&gt;</label>
+            <p class="correction" hidden></p>
+          </fieldset>
+          <fieldset class="question" data-bonne="0">
+            <legend>11. Quelle propriété CSS crée une grille ?</legend>
+            <label>
+            <input type="radio" name="q10" value="0"> display: grid</label>
+            <label>
+            <input type="radio" name="q10" value="1"> grid-mode: on</label>
+            <label>
+            <input type="radio" name="q10" value="2"> layout: grid</label>
+            <p class="correction" hidden></p>
+          </fieldset>
+          <fieldset class="question" data-bonne="0">
+            <legend>12. Quel élément regroupe le contenu principal de la page ?</legend>
+            <label>
+            <input type="radio" name="q11" value="0"> &lt;main&gt;</label>
+            <label>
+            <input type="radio" name="q11" value="1"> &lt;section-main&gt;</label>
+            <label>
+            <input type="radio" name="q11" value="2"> &lt;core&gt;</label>
+            <p class="correction" hidden></p>
+          </fieldset>
+          <p>
+          <button type="submit" class="btn btn-violet">Valider</button>
+          <button type="reset" class="btn btn-secondaire" style="color:var(--violet);border-color:var(--violet)">Recommencer</button></p>
+        </form>
+        <!-- Zone d'affichage de la note (remplie par JavaScript) -->
+        <div id="resultat" class="resultat" role="status" hidden>
+        </div>
+      </section>
+    </main>
+    <!-- Pied de page -->
+    <footer class="pied">
+      <p>&copy; 2026 Ala KHALFALLAH – IIT, 1ère année GI</p>
+    </footer>
+    <!-- Script JavaScript du quizz -->
+    <script src="js/quizz.js"></script>
+  </body>
+</html>

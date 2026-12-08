@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="fr">
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Site personnel d'Ala Khalfallah, étudiante en cycle d'ingénieur en informatique à l'IIT.">
+    <title>Contact | Ala KHALFALLAH</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Poppins:wght@600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <!-- Feuille de style commune à toutes les pages -->
+    <link rel="stylesheet" href="css/style.css">
+  </head>
+  <body>
+    <!-- En-tête : logo et menu de navigation (identique sur toutes les pages) -->
+    <header class="entete">
+      <div class="entete-contenu">
+        <a href="index.html" class="logo">Ala<span>.</span>K</a>
+        <nav aria-label="Navigation principale">
+          <ul>
+            <li><a href="index.html">Accueil</a></li>
+            <li><a href="parcours.html">Parcours</a></li>
+            <li><a href="competences.html">Compétences</a></li>
+            <li><a href="stages.html">Stages</a></li>
+            <li><a href="matieres.html">Matières</a></li>
+            <li><a href="projet.html">Projets</a></li>
+            <li><a href="passions.html">Passions</a></li>
+            <li><a href="quizz.html">Quizz</a></li>
+            <li><a href="temoignage.html">Témoignage IIT</a></li>
+            <li><a href="contact.html" class="btn-nav actif">Contact</a></li>
+          </ul>
+        </nav>
+      </div>
+    </header>
+    <!-- Contenu principal de la page -->
+    <main>
+      <!-- Bannière de titre de la page -->
+      <section class="page-titre">
+        <h1>Contact</h1>
+        <p>Un message, une question ? Écrivez-moi</p>
+      </section>
+      <section class="bloc">
+        <!-- Formulaire de contact : ouvre le client mail avec les informations saisies -->
+        <form class="formulaire" action="mailto:alakhalfallah10@gmail.com" method="post" enctype="text/plain">
+          <div class="champ">
+            <label for="nom">Nom complet</label>
+            <input type="text" id="nom" name="nom" required>
+          </div>
+          <div class="champ">
+            <label for="email">Votre e-mail</label>
+            <input type="email" id="email" name="email" required>
+          </div>
+          <div class="champ">
+            <label for="sujet">Sujet</label>
+            <input type="text" id="sujet" name="sujet" required>
+          </div>
+          <div class="champ">
+            <label for="message">Message</label>
+            <textarea id="message" name="message" rows="6" required></textarea>
+          </div>
+          <button type="submit" class="btn btn-violet">Envoyer le message</button>
+        </form>
+      </section>
+    </main>
+    <!-- Pied de page -->
+    <footer class="pied">
+      <p>&copy; 2026 Ala KHALFALLAH – IIT, 1ère année GI</p>
+    </footer>
+  </body>
+</html>
